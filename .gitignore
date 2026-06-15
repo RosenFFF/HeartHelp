@@ -27,23 +27,27 @@ lerna-debug.log*
 .DS_Store
 Thumbs.db
 
-# Screenshots & images
+# Screenshots & images (keep only src/assets/)
 *.png
 *.jpg
 *.jpeg
-# Allow project asset images
 !src/assets/**/*.png
 !src/assets/**/*.jpg
 !src/assets/**/*.jpeg
 
-# IDE / AI temp
+# AI / IDE temp
+.claude/
 .claude-session-state.json
 .playwright-mcp/
 memory/
 .openclaw/
+CLAUDE.md
 
 # Env
 *.local
 .env
 .env.*
 !.env.example
+
+# Docs (project docs only)
+docs/
